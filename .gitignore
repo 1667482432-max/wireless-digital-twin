@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Competition-supplied data: retain locally, do not publish.
+Round1_Train_Channel.npy
+Round1_Train_Pos.npy
+Round1_Test_Pos.npy
+Round1_Map.ply
+
+# Generated local training artifacts and caches.
+artifacts/
+
+# Keep the corrected guide only; Office lock files are temporary.
+~$*.docx
+无线数字孪生项目代码说明.docx

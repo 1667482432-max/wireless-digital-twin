@@ -1,0 +1,44 @@
+{
+  "seed": 20260803,
+  "data": {
+    "setup_path": "Round1_Setup.json",
+    "map_path": "Round1_Map.ply",
+    "train_pos_path": "Round1_Train_Pos.npy",
+    "train_channel_path": "Round1_Train_Channel.npy",
+    "test_pos_path": "Round1_Test_Pos.npy",
+    "bev_path": "artifacts/round1_bev.npz",
+    "split_path": "artifacts/split_baseline_pca.npz",
+    "cell_size_m": 1.0,
+    "map_padding_m": 20.0,
+    "patch_size": 33,
+    "subset_size": null,
+    "val_fraction": 0.252016129,
+    "zero_power_epsilon": 0.0,
+    "pca_path": "artifacts/channel_pca_norm_rank128.npz"
+  },
+  "model": {
+    "decoder": "pca",
+    "rank": 128,
+    "map_channels": 5,
+    "map_embedding_dim": 96,
+    "position_frequencies": 12,
+    "hidden_dim": 512,
+    "hidden_layers": 5,
+    "dropout": 0.02
+  },
+  "training": {
+    "epochs": 200,
+    "batch_size": 8,
+    "num_workers": 0,
+    "learning_rate": 0.001,
+    "weight_decay": 0.00001,
+    "gradient_clip_norm": 1.0,
+    "amp": false,
+    "pas_weight": 0.3,
+    "pdp_weight": 0.3,
+    "h_weight": 0.4,
+    "amplitude_weight": 0.02,
+    "validate_every": 5,
+    "checkpoint_dir": "artifacts/checkpoints/baseline_pca_weighted"
+  }
+}

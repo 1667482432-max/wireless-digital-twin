@@ -1,0 +1,43 @@
+{
+  "seed": 20260803,
+  "data": {
+    "setup_path": "Round1_Setup.json",
+    "map_path": "Round1_Map.ply",
+    "train_pos_path": "Round1_Train_Pos.npy",
+    "train_channel_path": "Round1_Train_Channel.npy",
+    "test_pos_path": "Round1_Test_Pos.npy",
+    "bev_path": "artifacts/round1_bev.npz",
+    "split_path": "artifacts/split_smoke.npz",
+    "cell_size_m": 1.0,
+    "map_padding_m": 20.0,
+    "patch_size": 33,
+    "subset_size": 6,
+    "val_fraction": 0.3333333333,
+    "zero_power_epsilon": 0.0
+  },
+  "model": {
+    "decoder": "cp",
+    "rank": 2,
+    "map_channels": 5,
+    "map_embedding_dim": 16,
+    "position_frequencies": 2,
+    "hidden_dim": 32,
+    "hidden_layers": 1,
+    "dropout": 0.0
+  },
+  "training": {
+    "epochs": 1,
+    "batch_size": 1,
+    "num_workers": 0,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip_norm": 1.0,
+    "amp": false,
+    "pas_weight": 0.3,
+    "pdp_weight": 0.3,
+    "h_weight": 0.4,
+    "amplitude_weight": 0.05,
+    "validate_every": 1,
+    "checkpoint_dir": "artifacts/checkpoints/smoke"
+  }
+}
