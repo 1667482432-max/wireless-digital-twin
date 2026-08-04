@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+artifacts/
+Round1_Test_Channel.npy
